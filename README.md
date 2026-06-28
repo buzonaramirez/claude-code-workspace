@@ -2,7 +2,7 @@
 
 Este repositorio es un espacio de trabajo personal para explorar y practicar con Claude Code.
 
-## Caracteristicas
+## Características
 
 - Integración con GitHub CLI
 - Control de versiones con Git
